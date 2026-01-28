@@ -1,0 +1,178 @@
+/* Reset & Font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* App Background */
+.app {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #5f2eea, #2b1c66);
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top Bar */
+.top-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: white;
+  font-size: 18px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Card Background */
+.card-bg {
+  margin: 30px auto;
+  padding: 40px 0;
+  max-width: 420px;
+  background: radial-gradient(circle at top, #7a4dff, #2b1c66);
+  border-radius: 24px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Sign Up Card */
+.signup-card {
+  width: 280px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.signup-card h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.social-btns {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.social-btns button {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  padding: 10px 0;
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.social-btns button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.signup-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.signup-card input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin: 12px 0;
+}
+
+.create-btn {
+  width: 100%;
+  padding: 12px;
+  background: #7a4dff;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.create-btn:hover {
+  background: #9558ff;
+}
+
+.signin {
+  margin-top: 14px;
+  font-size: 12px;
+}
+
+.signin span {
+  color: #cdbdff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.signin span:hover {
+  text-decoration: underline;
+}
+
+/* Bottom Layout */
+.bottom-layout {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.box.small {
+  height: 120px;
+}
+
+.box.tall {
+  grid-row: span 2;
+  height: 260px;
+}
