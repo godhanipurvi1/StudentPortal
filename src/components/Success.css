@@ -1,0 +1,64 @@
+/* Success Page using Global UI Variables */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+  background-color: var(--main-bg);
+  color: var(--primary-text);
+}
+
+.success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, var(--primary-10), var(--primary-4));
+}
+
+.success-card {
+  background: var(--card-bg);
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.success-icon {
+  font-size: 60px;
+  color: var(--success-color);
+  margin-bottom: 20px;
+}
+
+.success-card h1 {
+  margin: 10px 0;
+  color: var(--primary-text);
+}
+
+.success-card p {
+  color: var(--secondary-text);
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.success-btn {
+  padding: 12px 30px;
+  background: var(--success-color);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.success-btn:hover {
+  background: #00a63c; /* Slightly darker green for hover */
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

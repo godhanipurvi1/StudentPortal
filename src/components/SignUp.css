@@ -1,0 +1,174 @@
+/* SignUp.css */
+
+/* 1. Page Background & Centering */
+.min-h-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc; /* Soft slate white */
+  font-family: 'Inter', -apple-system, sans-serif;
+  padding: 1.5rem;
+}
+
+/* 2. The Auth Card */
+.bg-white {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 2.5rem;
+  border-radius: 2rem; /* Smooth, modern rounded corners */
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 
+              0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f1f5f9;
+}
+
+/* 3. Header Styling */
+.text-center h1 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1e293b;
+  letter-spacing: -0.025em;
+}
+
+.text-gray-500 {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+/* 4. Input Groups & Icons */
+.space-y-5 {
+  margin-top: 2rem;
+}
+
+.relative {
+  position: relative;
+  margin-top: 0.5rem;
+}
+
+/* Positioning Icons */
+.absolute.left-3 {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8; /* Slate icon color */
+  pointer-events: none;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px 14px 44px; /* Space for icon on left */
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  font-size: 1rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 0.25rem;
+}
+
+/* 5. Main Action Button */
+button.w-full {
+  width: 100%;
+  background-color: #4338ca;
+  color: white;
+  padding: 16px;
+  border-radius: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+button.w-full:hover {
+  background-color: #3730a3;
+}
+
+button.w-full:active {
+  transform: scale(0.97);
+}
+
+/* 6. Social Login Section */
+.my-8 {
+  margin: 2.5rem 0;
+  position: relative;
+  text-align: center;
+}
+
+.my-8::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  border-top: 1px solid #e2e8f0;
+  z-index: 1;
+}
+
+.my-8 span {
+  position: relative;
+  z-index: 2;
+  background: #ffffff;
+  padding: 0 12px;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.flex.justify-center.gap-4 {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.rounded-full {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.rounded-full:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+/* 7. Bottom Link */
+.footer-text {
+  margin-top: 2rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.login-link-btn {
+  background: none;
+  border: none;
+  color: #4338ca;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 6px;
+}
+
+.login-link-btn:hover {
+  text-decoration: underline;
+}

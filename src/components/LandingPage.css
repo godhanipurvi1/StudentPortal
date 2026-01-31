@@ -1,0 +1,127 @@
+/* body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.landing-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  min-height: 100vh;
+  padding: 50px;
+  border-radius: 20px;
+  margin: 20px;
+  box-shadow: 0 10px 50px rgba(0,0,0,0.1);
+}
+
+.content {
+  max-width: 50%;
+}
+
+.content h1 {
+  font-size: 48px;
+  color: #333;
+}
+
+.content h1 span {
+  font-weight: bold;
+  color: #5f2eea;
+}
+
+.content p {
+  margin: 20px 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.signup-btn {
+  padding: 12px 30px;
+  background-color: #f7a600;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #e69100;
+}
+
+.illustration img {
+  max-width: 500px;
+  border-radius: 20px;
+} */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b3b8f, #1e60c4);
+}
+
+/* Landing Page Container */
+.landing-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  min-height: 100vh;
+  margin: 20px;
+  padding: 50px;
+
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+
+  box-shadow: 0 10px 40px rgba(31, 38, 135, 0.35);
+  color: white;
+}
+
+/* Content */
+.content {
+  max-width: 50%;
+}
+
+.content h1 {
+  font-size: 48px;
+  color: white;
+}
+
+.content h1 span {
+  font-weight: bold;
+  color: #cce0ff;
+}
+
+.content p {
+  margin: 20px 0;
+  color: #e0e8ff;
+  line-height: 1.6;
+}
+
+/* Button */
+.signup-btn {
+  padding: 12px 32px;
+  background-color: #051f5f;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background-color: #0b3b8f;
+  transform: translateY(-2px);
+}
+
+/* Image */
+.illustration img {
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}

@@ -1,0 +1,39 @@
+// theme.js
+export const theme = {
+  colors: {
+    // Main Colors
+    main: "#6B0BDB",          // Main color
+    hover: "#42007F",         // Hover state
+    disabled: "#AD9DD9",      // Disabled input
+    sectionBackground: "#EAEAF5", // Section background
+    cardBackground: "#FFFFFF",    // Card background
+    mainBackground: "#F7F5FA",   // Main page background
+
+    // Text Colors
+    disabledText: "#BDBDBD",
+    secondaryText: "#4F4F4F",
+    primaryText: "#0F061A",
+
+    // Status Colors
+    warning: "#ED6C02",
+    error: "#D32F2F",
+    success: "#00C950",
+
+    // Primary gradient scale
+    primaryScale: {
+      1: "#320067",
+      2: "#4A0080",
+      3: "#6200AB",
+      4: "#7A00D1",
+      5: "#8100FA",
+      6: "#AD3BFF",
+      7: "#BF8FFF",
+      8: "#D019FF",
+      9: "#E3BCFF",
+      10: "#F5E7FF"
+    }
+  },
+  fonts: {
+    main: "'Poppins', sans-serif"
+  }
+};

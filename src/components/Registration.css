@@ -1,0 +1,104 @@
+/* Registration.css */
+
+/* Centers the card on the screen */
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f0ff; /* Very light purple background */
+  font-family: 'Inter', sans-serif;
+  padding: 20px;
+}
+
+/* The White Card */
+.login-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 40px;
+  border-radius: 30px; /* Modern rounded corners */
+  box-shadow: 0 15px 35px rgba(108, 43, 217, 0.1);
+  text-align: center;
+}
+
+h2 {
+  color: #1f2937;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* Inputs styling */
+input {
+  width: 100%;
+  padding: 14px 18px;
+  margin: 10px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background-color: #f9fafb;
+  font-size: 15px;
+  box-sizing: border-box; /* Keeps padding from breaking layout */
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6c2bd9;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(108, 43, 217, 0.1);
+}
+
+/* Purple Register Button */
+button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background-color: #6c2bd9; /* Main Purple */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+button:hover {
+  background-color: #5b21b6;
+  transform: translateY(-1px);
+}
+
+/* Social Buttons Grid */
+.socials {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.socials button {
+  margin-top: 0;
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 10px;
+}
+
+.socials button:hover {
+  background-color: #f9fafb;
+}
+
+/* Footer Link */
+a {
+  color: #6c2bd9;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
